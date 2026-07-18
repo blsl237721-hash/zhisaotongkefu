@@ -1,0 +1,9 @@
+collection_name: agent
+persist_directory: chroma_db
+k: 3
+data_path: data
+md5_hex_store: md5.txt # 是用来记录哪些被处理过的文件
+allow_knowledge_file_type: ["txt", "pdf"]     # 允许被存储到向量库的文件类型
+chunk_size: 200                               # 每个文件的分块大小，单位为字符
+chunk_overlap: 20                             # 每个分块之间的重叠字符，单位为字符
+separator: ["\n\n","\n","",".","!","。","?"]   # 分隔符，用于将文件内容分割成多个分块

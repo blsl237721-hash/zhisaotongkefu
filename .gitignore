@@ -1,0 +1,42 @@
+# ===== Python =====
+__pycache__/          # Python 运行后自动生成的缓存文件夹
+*.py[cod]             # 编译后的 Python 文件（.pyc、.pyo、.pyd）
+*$py.class            # Java 风格的 Python 编译文件
+*.egg-info/           # Python 包的元数据文件夹
+dist/                 # 打包后的发布文件夹
+build/                # 编译构建文件夹
+*.egg                 # Python 包文件
+
+# ===== 虚拟环境 =====
+venv/                 # 虚拟环境文件夹（非常大，别人不需要）
+.env/                 # 环境变量文件夹
+.env.local            # 本地环境变量文件
+
+# ===== 密钥和配置 =====
+.env                  # 你的 API Key 等敏感信息
+*.key                 # 任何 .key 结尾的密钥文件
+secrets.toml          # Streamlit 的密钥配置文件
+
+# ===== 数据库 =====
+*.db                  # 所有 SQLite 数据库文件
+*.sqlite              # SQLite 数据库文件
+chroma_db/            # Chroma 向量数据库的本地存储文件夹
+
+# ===== PostgreSQL 数据库 =====
+*.postgres
+*.pgdata
+postgres-data/
+
+# ===== 编辑器 =====
+.vscode/              # VS Code 的配置文件夹
+.idea/                # PyCharm 的配置文件夹
+*.swp                 # Vim 编辑器的临时文件
+.DS_Store             # Mac 系统的文件夹元数据文件
+
+# ===== 日志 =====
+logs/                 # 日志文件夹
+*.log                 # 所有 .log 结尾的日志文件
+
+# ===== 其他 =====
+*.zip                 # 压缩包
+*.tar.gz              # 压缩包

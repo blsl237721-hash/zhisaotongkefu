@@ -1,0 +1,12 @@
+2026-07-18 10:43:41,949 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息。
+2026-07-18 10:43:41,949 - agent - DEBUG - middleware.py:45 - [log_before_model]HumanMessage | 依据我的城市帮我推荐扫地机器人
+2026-07-18 10:43:43,476 - agent - INFO - middleware.py:24 - [tool monitor]执行工具: get_user_location
+2026-07-18 10:43:43,476 - agent - INFO - middleware.py:25 - [tool monitor]传入参数: {}
+2026-07-18 10:43:43,480 - agent - INFO - middleware.py:29 - [tool monitor]工具get_user_location调用成功
+2026-07-18 10:43:43,482 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息。
+2026-07-18 10:43:43,482 - agent - DEBUG - middleware.py:45 - [log_before_model]ToolMessage | 合肥
+2026-07-18 10:43:45,785 - agent - INFO - middleware.py:24 - [tool monitor]执行工具: rag_summarize
+2026-07-18 10:43:45,785 - agent - INFO - middleware.py:25 - [tool monitor]传入参数: {'query': '合肥地区扫地机器人选购推荐，考虑天气、地面类型和常见家居环境'}
+2026-07-18 10:43:46,412 - agent - INFO - middleware.py:29 - [tool monitor]工具rag_summarize调用成功
+2026-07-18 10:43:46,414 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息。
+2026-07-18 10:43:46,414 - agent - DEBUG - middleware.py:45 - [log_before_model]ToolMessage | 检索提示：在知识库中未找到相关资料。请引导用户咨询其他问题或尝试更简洁的关键词。
