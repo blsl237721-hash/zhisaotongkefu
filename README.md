@@ -9,12 +9,13 @@ ZhiSaoTong Assistant is an AI-powered conversational assistant designed for robo
 ## Tech Stack
 
 - **Frontend**: Streamlit
-- **LLM**: DeepSeek / HunYuan
+- **LLM**: Tongyi
 - **Agent Framework**: LangChain
+- **Observation and Evaluation**: LangSmith (LLM call tracking, agent debugging, and evaluation)
 - **Vector Database**: ChromaDB
 - **Document Loader**: PyPDFLoader
 - **Database**: PostgreSQL / SQLite
-- **External API**: Amap (IP Geolocation + Weather)
+- **External API**: Amap (Scalable)
 
 ## Features
 
